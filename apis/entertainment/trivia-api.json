@@ -1,0 +1,21 @@
+{
+  "id": "trivia-api",
+  "name": "Open Trivia DB",
+  "name_zh": "开放 trivia 题库",
+  "category": "entertainment",
+  "tags": ["quiz", "trivia", "no-auth"],
+  "description": "Free API to retrieve trivia questions across multiple categories.",
+  "description_zh": "免费 trivia 题库 API，支持多分类随机出题。",
+  "base_url": "https://opentdb.com/api.php",
+  "auth": "none",
+  "pricing": "free",
+  "rate_limit": "Fair use",
+  "https": true,
+  "cors": true,
+  "china_accessible": true,
+  "docs_url": "https://opentdb.com/api_config.php",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

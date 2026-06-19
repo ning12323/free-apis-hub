@@ -1,0 +1,21 @@
+{
+  "id": "groq",
+  "name": "Groq Cloud",
+  "name_zh": "Groq 云推理",
+  "category": "ai",
+  "tags": ["llm", "inference", "apiKey"],
+  "description": "Fast LLM inference API with a generous free tier for developers.",
+  "description_zh": "高速大模型推理 API，开发者免费层额度较为慷慨。",
+  "base_url": "https://api.groq.com/openai/v1",
+  "auth": "apiKey",
+  "pricing": "freemium",
+  "rate_limit": "Free tier with RPM/TPM limits",
+  "https": true,
+  "cors": true,
+  "china_accessible": false,
+  "docs_url": "https://console.groq.com/docs",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

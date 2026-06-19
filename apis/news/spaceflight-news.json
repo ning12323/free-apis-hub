@@ -1,0 +1,21 @@
+{
+  "id": "spaceflight-news",
+  "name": "Spaceflight News API",
+  "name_zh": "航天新闻 API",
+  "category": "news",
+  "tags": ["space", "no-auth"],
+  "description": "Spaceflight-related news articles aggregated from multiple sources.",
+  "description_zh": "聚合多家来源的航天相关新闻文章。",
+  "base_url": "https://api.spaceflightnewsapi.net/v4",
+  "auth": "none",
+  "pricing": "free",
+  "rate_limit": "Fair use",
+  "https": true,
+  "cors": true,
+  "china_accessible": true,
+  "docs_url": "https://spaceflightnewsapi.net",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

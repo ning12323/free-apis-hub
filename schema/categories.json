@@ -1,0 +1,42 @@
+{
+  "ai": {
+    "name": "AI & Machine Learning",
+    "name_zh": "人工智能"
+  },
+  "development": {
+    "name": "Development",
+    "name_zh": "开发工具"
+  },
+  "entertainment": {
+    "name": "Entertainment",
+    "name_zh": "娱乐"
+  },
+  "finance": {
+    "name": "Finance",
+    "name_zh": "金融"
+  },
+  "geocoding": {
+    "name": "Geocoding & Maps",
+    "name_zh": "地理编码与地图"
+  },
+  "images": {
+    "name": "Images & Photos",
+    "name_zh": "图片"
+  },
+  "news": {
+    "name": "News",
+    "name_zh": "新闻"
+  },
+  "translation": {
+    "name": "Translation",
+    "name_zh": "翻译"
+  },
+  "utilities": {
+    "name": "Utilities",
+    "name_zh": "实用工具"
+  },
+  "weather": {
+    "name": "Weather",
+    "name_zh": "天气"
+  }
+}

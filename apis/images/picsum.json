@@ -1,0 +1,21 @@
+{
+  "id": "picsum",
+  "name": "Lorem Picsum",
+  "name_zh": "Lorem Picsum 占位图",
+  "category": "images",
+  "tags": ["placeholder", "no-auth"],
+  "description": "Placeholder image service with customizable size, blur and grayscale.",
+  "description_zh": "可自定义尺寸、模糊与灰度的占位图片服务。",
+  "base_url": "https://picsum.photos",
+  "auth": "none",
+  "pricing": "free",
+  "rate_limit": "Fair use",
+  "https": true,
+  "cors": true,
+  "china_accessible": true,
+  "docs_url": "https://picsum.photos",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

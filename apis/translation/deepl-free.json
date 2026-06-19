@@ -1,0 +1,21 @@
+{
+  "id": "deepl-free",
+  "name": "DeepL API Free",
+  "name_zh": "DeepL 免费 API",
+  "category": "translation",
+  "tags": ["translate", "apiKey"],
+  "description": "High-quality neural translation with a free API plan for developers.",
+  "description_zh": "高质量神经网络翻译，提供开发者免费 API 计划。",
+  "base_url": "https://api-free.deepl.com/v2",
+  "auth": "apiKey",
+  "pricing": "freemium",
+  "rate_limit": "500,000 characters/month (free)",
+  "https": true,
+  "cors": false,
+  "china_accessible": false,
+  "docs_url": "https://www.deepl.com/pro-api",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

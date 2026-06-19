@@ -1,0 +1,21 @@
+{
+  "id": "gnews",
+  "name": "GNews",
+  "name_zh": "GNews 新闻",
+  "category": "news",
+  "tags": ["headlines", "apiKey"],
+  "description": "Search news articles from worldwide sources with a free API tier.",
+  "description_zh": "搜索全球新闻文章，提供免费 API 层。",
+  "base_url": "https://gnews.io/api/v4",
+  "auth": "apiKey",
+  "pricing": "freemium",
+  "rate_limit": "100 requests/day (free)",
+  "https": true,
+  "cors": false,
+  "china_accessible": false,
+  "docs_url": "https://gnews.io/docs/v4",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "dog-api",
+  "name": "Dog CEO",
+  "name_zh": "Dog CEO 狗狗图",
+  "category": "images",
+  "tags": ["animals", "no-auth"],
+  "description": "Random dog images and breed information without authentication.",
+  "description_zh": "随机狗狗图片与品种信息，无需认证。",
+  "base_url": "https://dog.ceo/api",
+  "auth": "none",
+  "pricing": "free",
+  "rate_limit": "Fair use",
+  "https": true,
+  "cors": true,
+  "china_accessible": true,
+  "docs_url": "https://dog.ceo/dog-api/documentation/",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "frankfurter",
+  "name": "Frankfurter",
+  "name_zh": "Frankfurter 汇率",
+  "category": "finance",
+  "tags": ["exchange-rate", "no-auth"],
+  "description": "Free open-source currency data API with no usage limits or API keys.",
+  "description_zh": "免费开源的汇率数据 API，无需 API Key，无使用限制。",
+  "base_url": "https://api.frankfurter.app",
+  "auth": "none",
+  "pricing": "free",
+  "rate_limit": "No hard limit",
+  "https": true,
+  "cors": true,
+  "china_accessible": true,
+  "docs_url": "https://www.frankfurter.app/docs",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

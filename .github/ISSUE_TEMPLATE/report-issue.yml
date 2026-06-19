@@ -1,0 +1,30 @@
+name: Report Issue
+description: Report incorrect info or a dead API
+title: "[Report] "
+labels: ["report"]
+body:
+  - type: input
+    id: api-id
+    attributes:
+      label: API ID
+      placeholder: open-meteo
+    validations:
+      required: true
+  - type: dropdown
+    id: issue-type
+    attributes:
+      label: 问题类型
+      options:
+        - 信息错误
+        - API 已失效
+        - 文档链接失效
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 详细说明
+      description: 请附上官方公告、错误截图或复现步骤
+    validations:
+      required: true

@@ -1,0 +1,21 @@
+{
+  "id": "pokeapi",
+  "name": "PokéAPI",
+  "name_zh": "PokéAPI 宝可梦",
+  "category": "entertainment",
+  "tags": ["games", "no-auth"],
+  "description": "Free RESTful API with comprehensive Pokémon data.",
+  "description_zh": "免费的宝可梦数据 REST API，数据全面。",
+  "base_url": "https://pokeapi.co/api/v2",
+  "auth": "none",
+  "pricing": "free",
+  "rate_limit": "Fair use",
+  "https": true,
+  "cors": true,
+  "china_accessible": true,
+  "docs_url": "https://pokeapi.co/docs/v2",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "exchangerate-api",
+  "name": "ExchangeRate-API",
+  "name_zh": "ExchangeRate-API",
+  "category": "finance",
+  "tags": ["exchange-rate", "apiKey"],
+  "description": "Currency conversion API with a free tier after registration.",
+  "description_zh": "货币换算 API，注册后可使用免费层。",
+  "base_url": "https://v6.exchangerate-api.com",
+  "auth": "apiKey",
+  "pricing": "freemium",
+  "rate_limit": "1,500 requests/month (free)",
+  "https": true,
+  "cors": true,
+  "china_accessible": true,
+  "docs_url": "https://www.exchangerate-api.com/docs",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

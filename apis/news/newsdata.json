@@ -1,0 +1,21 @@
+{
+  "id": "newsdata",
+  "name": "NewsData.io",
+  "name_zh": "NewsData.io",
+  "category": "news",
+  "tags": ["headlines", "apiKey"],
+  "description": "Live news data API covering global sources with a free developer plan.",
+  "description_zh": "覆盖全球来源的实时新闻 API，提供开发者免费计划。",
+  "base_url": "https://newsdata.io/api/1",
+  "auth": "apiKey",
+  "pricing": "freemium",
+  "rate_limit": "200 credits/day (free)",
+  "https": true,
+  "cors": false,
+  "china_accessible": false,
+  "docs_url": "https://newsdata.io/documentation",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

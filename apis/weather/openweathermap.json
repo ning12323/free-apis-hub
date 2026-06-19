@@ -1,0 +1,21 @@
+{
+  "id": "openweathermap",
+  "name": "OpenWeatherMap",
+  "name_zh": "OpenWeatherMap",
+  "category": "weather",
+  "tags": ["forecast", "apiKey"],
+  "description": "Global weather data with a free tier requiring registration and API key.",
+  "description_zh": "全球天气数据服务，免费层需注册并申请 API Key。",
+  "base_url": "https://api.openweathermap.org",
+  "auth": "apiKey",
+  "pricing": "freemium",
+  "rate_limit": "1,000 calls/day (free tier)",
+  "https": true,
+  "cors": true,
+  "china_accessible": false,
+  "docs_url": "https://openweathermap.org/api",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

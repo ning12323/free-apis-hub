@@ -1,0 +1,21 @@
+{
+  "id": "openrouter",
+  "name": "OpenRouter",
+  "name_zh": "OpenRouter",
+  "category": "ai",
+  "tags": ["llm", "chat", "apiKey"],
+  "description": "Unified API gateway for multiple LLM providers with a free credits tier.",
+  "description_zh": "统一接入多家大模型提供商的 API 网关，提供免费额度。",
+  "base_url": "https://openrouter.ai/api/v1",
+  "auth": "apiKey",
+  "pricing": "freemium",
+  "rate_limit": "Varies by model",
+  "https": true,
+  "cors": true,
+  "china_accessible": false,
+  "docs_url": "https://openrouter.ai/docs",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

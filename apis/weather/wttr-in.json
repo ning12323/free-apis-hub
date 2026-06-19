@@ -1,0 +1,21 @@
+{
+  "id": "wttr-in",
+  "name": "wttr.in",
+  "name_zh": "wttr.in 终端天气",
+  "category": "weather",
+  "tags": ["forecast", "cli", "no-auth"],
+  "description": "Console-oriented weather service returning human-readable or JSON forecasts.",
+  "description_zh": "面向终端的天气服务，支持纯文本与 JSON 格式输出。",
+  "base_url": "https://wttr.in",
+  "auth": "none",
+  "pricing": "free",
+  "rate_limit": "Fair use",
+  "https": true,
+  "cors": false,
+  "china_accessible": false,
+  "docs_url": "https://github.com/chubin/wttr.in",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

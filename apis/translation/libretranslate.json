@@ -1,0 +1,21 @@
+{
+  "id": "libretranslate",
+  "name": "LibreTranslate",
+  "name_zh": "LibreTranslate",
+  "category": "translation",
+  "tags": ["translate", "open-source"],
+  "description": "Free and open-source machine translation API with self-hosting option.",
+  "description_zh": "免费开源的机器翻译 API，也支持自行部署。",
+  "base_url": "https://libretranslate.com",
+  "auth": "apiKey",
+  "pricing": "freemium",
+  "rate_limit": "Limited on public instance",
+  "https": true,
+  "cors": true,
+  "china_accessible": false,
+  "docs_url": "https://docs.libretranslate.com",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

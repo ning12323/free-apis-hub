@@ -1,0 +1,21 @@
+{
+  "id": "postman-echo",
+  "name": "Postman Echo",
+  "name_zh": "Postman Echo",
+  "category": "development",
+  "tags": ["testing", "http", "no-auth"],
+  "description": "Echo service for testing HTTP methods, headers, and authentication.",
+  "description_zh": "用于测试 HTTP 方法、请求头与认证的 Echo 服务。",
+  "base_url": "https://postman-echo.com",
+  "auth": "none",
+  "pricing": "free",
+  "rate_limit": "Fair use",
+  "https": true,
+  "cors": true,
+  "china_accessible": true,
+  "docs_url": "https://postman-echo.com",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

@@ -1,0 +1,51 @@
+name: Add API
+description: Propose a new free public API entry
+title: "[Add API] "
+labels: ["api-addition"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢提议新 API！你也可以直接提交 Pull Request，在 `apis/<category>/<id>.json` 添加 JSON 文件。
+  - type: input
+    id: name
+    attributes:
+      label: API 名称
+      placeholder: Open-Meteo
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: 官方文档链接
+      placeholder: https://example.com/docs
+    validations:
+      required: true
+  - type: dropdown
+    id: auth
+    attributes:
+      label: 认证方式
+      options:
+        - none
+        - apiKey
+        - oauth
+        - other
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: 定价
+      options:
+        - free
+        - freemium
+        - trial
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 补充说明
+      description: 免费额度、使用限制、是否大陆可用等
+    validations:
+      required: false

@@ -1,0 +1,21 @@
+{
+  "id": "randomuser",
+  "name": "Random User Generator",
+  "name_zh": "随机用户生成",
+  "category": "utilities",
+  "tags": ["mock", "users", "no-auth"],
+  "description": "Generate random user profiles for placeholders and testing.",
+  "description_zh": "生成随机用户资料，用于占位与测试场景。",
+  "base_url": "https://randomuser.me/api",
+  "auth": "none",
+  "pricing": "free",
+  "rate_limit": "5,000 requests/day",
+  "https": true,
+  "cors": true,
+  "china_accessible": true,
+  "docs_url": "https://randomuser.me/documentation",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

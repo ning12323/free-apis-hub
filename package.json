@@ -1,0 +1,20 @@
+{
+  "name": "free-apis-hub",
+  "version": "1.0.0",
+  "description": "Curated index of free public APIs with Chinese-friendly metadata",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "export": "node scripts/export.mjs",
+    "health-check": "node scripts/health-check.mjs",
+    "check": "npm run validate && npm run export"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}

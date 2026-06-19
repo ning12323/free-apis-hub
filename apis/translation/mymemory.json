@@ -1,0 +1,21 @@
+{
+  "id": "mymemory",
+  "name": "MyMemory Translation",
+  "name_zh": "MyMemory 翻译",
+  "category": "translation",
+  "tags": ["translate", "no-auth"],
+  "description": "Free translation API powered by human and machine translation memories.",
+  "description_zh": "基于翻译记忆库的免费翻译 API，匿名可用。",
+  "base_url": "https://api.mymemory.translated.net",
+  "auth": "none",
+  "pricing": "free",
+  "rate_limit": "1,000 words/day (anonymous)",
+  "https": true,
+  "cors": true,
+  "china_accessible": true,
+  "docs_url": "https://mymemory.translated.net/doc/spec.php",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "jsonplaceholder",
+  "name": "JSONPlaceholder",
+  "name_zh": "JSONPlaceholder",
+  "category": "utilities",
+  "tags": ["mock", "testing", "no-auth"],
+  "description": "Fake online REST API for testing and prototyping front-end apps.",
+  "description_zh": "用于前端原型与测试的假数据 REST API。",
+  "base_url": "https://jsonplaceholder.typicode.com",
+  "auth": "none",
+  "pricing": "free",
+  "rate_limit": "Fair use",
+  "https": true,
+  "cors": true,
+  "china_accessible": true,
+  "docs_url": "https://jsonplaceholder.typicode.com",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

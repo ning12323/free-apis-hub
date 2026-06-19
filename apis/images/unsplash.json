@@ -1,0 +1,21 @@
+{
+  "id": "unsplash",
+  "name": "Unsplash API",
+  "name_zh": "Unsplash 图库",
+  "category": "images",
+  "tags": ["photos", "apiKey"],
+  "description": "Access high-quality photos from Unsplash with a free developer tier.",
+  "description_zh": "访问 Unsplash 高质量照片，提供免费开发者层。",
+  "base_url": "https://api.unsplash.com",
+  "auth": "apiKey",
+  "pricing": "freemium",
+  "rate_limit": "50 requests/hour (demo)",
+  "https": true,
+  "cors": true,
+  "china_accessible": false,
+  "docs_url": "https://unsplash.com/developers",
+  "status": "active",
+  "verified": true,
+  "last_checked": "2026-06-19",
+  "source": "manual"
+}

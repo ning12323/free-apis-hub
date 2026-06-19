@@ -1,0 +1,112 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/free-apis-hub/schema/api.schema.json",
+  "title": "Free API Entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "name_zh",
+    "category",
+    "description",
+    "description_zh",
+    "base_url",
+    "auth",
+    "pricing",
+    "https",
+    "docs_url",
+    "status",
+    "verified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Unique slug identifier"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "ai",
+        "development",
+        "entertainment",
+        "finance",
+        "geocoding",
+        "images",
+        "news",
+        "translation",
+        "utilities",
+        "weather"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10
+    },
+    "description_zh": {
+      "type": "string",
+      "minLength": 5
+    },
+    "base_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "auth": {
+      "type": "string",
+      "enum": ["none", "apiKey", "oauth", "other"]
+    },
+    "pricing": {
+      "type": "string",
+      "enum": ["free", "freemium", "trial"]
+    },
+    "rate_limit": {
+      "type": "string"
+    },
+    "https": {
+      "type": "boolean"
+    },
+    "cors": {
+      "type": "boolean"
+    },
+    "china_accessible": {
+      "type": "boolean"
+    },
+    "docs_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["active", "deprecated", "dead"]
+    },
+    "verified": {
+      "type": "boolean",
+      "description": "Maintainer has manually verified docs and availability"
+    },
+    "last_checked": {
+      "type": "string",
+      "format": "date"
+    },
+    "source": {
+      "type": "string",
+      "enum": ["manual", "community"]
+    }
+  }
+}
